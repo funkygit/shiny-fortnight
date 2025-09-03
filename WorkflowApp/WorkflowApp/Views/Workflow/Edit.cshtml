@@ -1,0 +1,56 @@
+﻿@model WorkflowApp.ViewModels.WorkflowViewModel
+
+@{
+    ViewBag.Title = "Edit Workflow: " + Model.Name;
+}
+
+<h2>Edit Workflow: @Model.Name</h2>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="panel panel-default">
+            <div class="panel-heading"><h3 class="panel-title">Nodes Palette</h3></div>
+            <div class="panel-body">
+                <div class="list-group">
+                    <div class="list-group-item draggable" draggable="true" data-node="rtsp-input"><i class="glyphicon glyphicon-facetime-video"></i> RTSP Input</div>
+                    <div class="list-group-item draggable" draggable="true" data-node="capture-frame"><i class="glyphicon glyphicon-camera"></i> Capture Frame</div>
+                    <div class="list-group-item draggable" draggable="true" data-node="display-image"><i class="glyphicon glyphicon-picture"></i> Display Image</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-9">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                Workflow Editor
+                <div class="pull-right">
+                    <button id="btnSave" class="btn btn-success btn-sm">
+                        <i class="glyphicon glyphicon-floppy-disk"></i> Save
+                    </button>
+                    <button id="btnExecute" class="btn btn-primary btn-sm">
+                        <i class="glyphicon glyphicon-play"></i> Execute
+                    </button>
+                    @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-default btn-sm" })
+                </div>
+            </div>
+            <div class="panel-body">
+                <div id="drawflow" data-workflow-id="@Model.Id" style="width: 100%; height: 600px; border: 1px solid #ddd;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <link href="https://cdn.jsdelivr.net/npm/drawflow@0.0.55/dist/drawflow.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/drawflow@0.0.55/dist/drawflow.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/signalr.js/2.4.3/jquery.signalR.min.js"></script>
+    <script src="~/signalr/hubs"></script>
+
+    <script src="~/Scripts/workflow-editor.js"></script>
+}
+
+<style>
+    /* All previous CSS styles go here */
+</style>

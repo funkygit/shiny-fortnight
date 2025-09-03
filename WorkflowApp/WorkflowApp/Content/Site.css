@@ -1,0 +1,98 @@
+﻿body {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+/* Set padding to keep content from hitting the edges */
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Override the default bootstrap behavior where horizontal description lists 
+   will truncate terms that are too long to fit in the left column 
+*/
+.dl-horizontal dt {
+    white-space: normal;
+}
+
+/* Set width on the form input elements since they're 100% wide by default */
+input,
+select,
+textarea {
+    max-width: 280px;
+}
+/* Drawflow Styles */
+.drawflow {
+    background: #f8f9fa;
+    min-height: 600px;
+}
+
+    .drawflow .drawflow-node {
+        background: white;
+        border: 2px solid #4ea1ff;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        min-width: 120px;
+    }
+
+        .drawflow .drawflow-node.selected {
+            border: 2px solid #ff6b6b;
+        }
+
+    .drawflow .connection .main-path {
+        stroke: #4ea1ff;
+        stroke-width: 3px;
+    }
+
+    .drawflow .point {
+        stroke: #4ea1ff;
+        stroke-width: 2px;
+        fill: white;
+    }
+
+        .drawflow .point.selected, .drawflow .point:hover {
+            fill: #4ea1ff;
+        }
+
+/* Node Styles */
+.title-box {
+    background: #4ea1ff;
+    color: white;
+    padding: 8px;
+    border-radius: 6px 6px 0 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.box {
+    padding: 10px;
+    font-size: 11px;
+}
+
+    .box input, .box select {
+        width: 100%;
+        margin: 2px 0;
+        padding: 2px;
+        font-size: 11px;
+    }
+
+    .box div[input], .box div[output] {
+        background: #e9ecef;
+        padding: 4px;
+        margin: 2px 0;
+        border-radius: 3px;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    .box div[input] {
+        background: #4ea1ff;
+        color: white;
+    }
+
+    .box div[output] {
+        background: #28a745;
+        color: white;
+    }
