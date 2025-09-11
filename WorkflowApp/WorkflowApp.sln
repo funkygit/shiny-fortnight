@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31729.503
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkflowApp", "WorkflowApp\WorkflowApp.csproj", "{F8CB70B4-5FC8-44CA-A2F3-76DA3B1ECB1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkflowApp.WorkerService", "WorkflowApp.WorkerService\WorkflowApp.WorkerService.csproj", "{55AE945B-E9F0-4383-BFA3-50EF22C369D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8CB70B4-5FC8-44CA-A2F3-76DA3B1ECB1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8CB70B4-5FC8-44CA-A2F3-76DA3B1ECB1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8CB70B4-5FC8-44CA-A2F3-76DA3B1ECB1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8CB70B4-5FC8-44CA-A2F3-76DA3B1ECB1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55AE945B-E9F0-4383-BFA3-50EF22C369D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55AE945B-E9F0-4383-BFA3-50EF22C369D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55AE945B-E9F0-4383-BFA3-50EF22C369D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55AE945B-E9F0-4383-BFA3-50EF22C369D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85870044-87BD-4C28-87E6-0E1F4D888081}
+	EndGlobalSection
+EndGlobal
