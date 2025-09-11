@@ -215,6 +215,17 @@
     }
 
     function setupDragAndDrop() {
+        // Setup native drag and drop.
+        var draggableElements = document.querySelectorAll('.draggable');
+
+        draggableElements.forEach(function (element) {
+            element.addEventListener('dragstart', function (e) {
+                e.dataTransfer.setData('text/plain', element.getAttribute('data-node'));
+                e.dataTransfer.effectAllowed = 'copy';
+            });
+        });
+
+        var drawFlowElement = document.getElementById('drawflow');
         // Your drag and drop logic here...
     }
 
